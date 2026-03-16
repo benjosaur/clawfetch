@@ -1,0 +1,2 @@
+# clawfetch
+Fastfetch for OpenClaw
